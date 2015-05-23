@@ -5,3 +5,8 @@ La descripción de la idea se encuentra en
 [Web del concepto](http://educaciontecnicomusical.blogspot.com.ar/2015/05/proyecto-musica-libre.html)
 
 Software o ideas afines que pueden servir de base:
+
+[Gnu Solfege](http://www.gnu.org/software/solfege/)
+[Tam Tam mini](http://dev.laptop.org/git/projects/tamtam/)
+
+Orca
